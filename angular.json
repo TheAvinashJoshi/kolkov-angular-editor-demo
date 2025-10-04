@@ -25,6 +25,11 @@
             "inlineStyleLanguage": "scss",
             "assets": [
               {
+  "glob": "**/*",
+  "input": "node_modules/@kolkov/angular-editor/assets/icons",
+  "output": "assets/ae-icons/"
+},
+              {
                 "glob": "**/*",
                 "input": "public"
               }
@@ -87,6 +92,11 @@
             "tsConfig": "tsconfig.spec.json",
             "inlineStyleLanguage": "scss",
             "assets": [
+              {
+  "glob": "**/*",
+  "input": "node_modules/@kolkov/angular-editor/assets/icons",
+  "output": "assets/ae-icons/"
+},
               {
                 "glob": "**/*",
                 "input": "public"
