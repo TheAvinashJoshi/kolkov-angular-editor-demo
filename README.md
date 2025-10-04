@@ -1,59 +1,20 @@
-# KolkovAngularEditorDemo
+# @kolkov/angular-editor Demo
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.0.
+This repository demonstrates the use of the **@kolkov/angular-editor** package — a rich text editor for Angular applications.
 
-## Development server
+## About
 
-To start a local development server, run:
+This project was created to explore and understand how to integrate and use **@kolkov/angular-editor** within an Angular project.  
+It provides a simple example setup showing how to configure, customize, and use the editor in a component.
 
-```bash
-ng serve
-```
+## Demo
+<img width="932" height="423" alt="image" src="https://github.com/user-attachments/assets/5bfeb388-ed68-48b0-8335-58012f2366e6" />
+<img width="935" height="224" alt="image" src="https://github.com/user-attachments/assets/9773c2e4-1f49-4283-a0f3-5a0e676b2a62" />
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## Disclaimer
+All credit for the @kolkov/angular-editor package goes to its original creators and maintainers.
+I do not claim any ownership or rights over the editor itself — this repository is only for educational and demonstration purposes.
 
-## Code scaffolding
+Official npm package: [@kolkov/angular-editor](https://www.npmjs.com/package/@kolkov/angular-editor/v/2.1.0)
+GitHub repository: [https://github.com/kolkov/angular-editor](https://github.com/kolkov/angular-editor)
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
